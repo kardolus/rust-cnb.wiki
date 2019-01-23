@@ -1,0 +1,2 @@
+- Start with detect cmd/detect/main.go
+- Then build cmd/build/main.go; Work happens here: modules/modules.go - Contribute()
