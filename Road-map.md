@@ -5,12 +5,7 @@
 4. Move target folder to cache (if Cargo.lock-based key is different than cached key)
 
 # Questions
-- Where do you use the cached meta data?
-- How does caching work? I do not want any commands to run if the app stayed the same (no install, no download rustup etc)
 
-# Look into naming
-- contributeNodeModules -> contributeRustModules (?)
-- contributeNPMCache -> contributeCargoCache (?)
 
 # Currently stuck here
 - App does not start when --clear-cache flag is omitted. 
